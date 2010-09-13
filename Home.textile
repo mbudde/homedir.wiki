@@ -1,1 +1,6 @@
-Welcome to the homedir wiki!
+Clone with:
+<pre>
+git clone --bare git://github.com/mbudde/homedir.git .homegit
+git --git-dir=.homegit --work-tree=. checkout
+</pre>
+(pass @-f@ to checkout to overwrite existing files)
