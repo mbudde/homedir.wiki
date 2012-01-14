@@ -1,7 +1,7 @@
 Clone with:
 
 ```console
-$ git clone --bare git://github.com/mbudde/homedir.git .homegit #asd f
+$ git clone --bare git://github.com/mbudde/homedir.git .homegit
 $ git --git-dir=.homegit --work-tree=. checkout
 $ . .bashrc
 ```
