@@ -27,7 +27,7 @@ $ git clone git://github.com/rupa/z.git ~/Code/cloned/z
 ```console
 $ mkdir -p ~/Code/android
 $ # Download SDK from http://developer.android.com/sdk/index.html
-$ # ... and extract to ~/Code/android
+$ # ... and extract to ~/opt/android (don't extract toplevel directory)
 $ . ~/.bashrc
 $ android
 ```
