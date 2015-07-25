@@ -11,7 +11,7 @@ $ . .bashrc
 ## Setup Vim
 
 ```console
-$ git clone git://github.com/gmarik/vundle.git ~/.vim/bundle/vundle
+$ git clone git@github.com:VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
 $ vim +BundleInstall
 ```
 
